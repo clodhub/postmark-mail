@@ -1,0 +1,59 @@
+{
+  "id": "com.clodhub.postmark-mail",
+  "name": "Postmark mail",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/postmark-mail",
+  "version": "0.1.0",
+  "ports": [
+    {
+      "id": "mail",
+      "name": "Mail",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/mail",
+      "version": "1.1.0"
+    }
+  ],
+  "settings": [
+    {
+      "id": "senderName",
+      "name": "Sendername",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "default": "Application"
+    },
+    {
+      "id": "fromVariable",
+      "name": "Fromvariable",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "default": "EMAIL_FROM"
+    },
+    {
+      "id": "businessVariable",
+      "name": "Businessvariable",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "default": "EMAIL_BUSINESS"
+    },
+    {
+      "id": "apiKeyVariable",
+      "name": "Apikeyvariable",
+      "type": "string",
+      "required": false,
+      "secret": false,
+      "default": "POSTMARK_SERVER_TOKEN"
+    },
+    {
+      "id": "apiKey",
+      "name": "Apikey",
+      "type": "string",
+      "required": false,
+      "secret": true
+    }
+  ]
+}

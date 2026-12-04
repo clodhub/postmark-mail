@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "jobs": ["mail"],
+  "profiles": [
+    {
+      "id": "postmark",
+      "load": {},
+      "cost": "metered",
+      "regions": ["any"],
+      "compliance": [],
+      "provider": {"name": "Postmark", "tier": "owner-selected", "limitsSource": null},
+      "notes": "Account allowance and current pricing require owner confirmation. No delivery volume is promised."
+    }
+  ],
+  "notes": "Simulated mode needs no account and makes no requests. Live mode needs a confirmed sender and Postmark server token."
+}
